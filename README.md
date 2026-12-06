@@ -4,6 +4,10 @@ A Wi-Fi controlled advertisement display built using ESP8266 NodeMCU and a 2.4-i
 
 Control the display wirelessly using a responsive web dashboard hosted directly on the ESP8266. No external server or internet connection is required.
 
+<p align="center">
+   <img src="esp8266_display_images/image1.jpeg" width= 350 />  
+</p>
+
 ## Features
 
 - Wireless message updates through a web dashboard
@@ -74,6 +78,10 @@ Use the dashboard to customize your display.
 ## Performance
 
 The project uses a 1-bit off-screen canvas and partial RGB565 updates to reduce unnecessary TFT redraws. Scrolling is time-based to help maintain consistent movement while the web server handles requests.
+
+<p align="center">
+   <img src="esp8266_display_images/image2.jpeg" width= 350 />  
+</p>
 
 ## Project Configuration
 
